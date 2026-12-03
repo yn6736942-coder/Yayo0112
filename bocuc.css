@@ -275,6 +275,7 @@ body {
     align-items: center;
     gap: 6px;
     transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    white-space: nowrap;
 }
 
 .sub-nav-btn:hover {
@@ -415,6 +416,7 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
     gap: 18px;
+    align-items: stretch;
 }
 
 .product-card {
@@ -468,7 +470,8 @@ body {
     font-size: 14px;
     font-weight: 600;
     color: #0f3d3e;
-    line-height: 1.4;
+    line-height: 1.35;
+    min-height: calc(1.35em * 2);
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
@@ -973,71 +976,95 @@ body {
 
 @media (max-width: 768px) {
     .yayo-header {
-        padding: 10px 3%;
+        padding: 8px 3%;
     }
 
     .header-container {
         flex-wrap: wrap;
-        gap: 8px;
-    }
-
-    .brand-group {
-        padding: 4px 8px;
         gap: 6px;
     }
 
+    .brand-group {
+        padding: 3px 6px;
+        gap: 5px;
+    }
+
     .brand-logo {
-        width: 30px;
-        height: 30px;
-        font-size: 18px;
+        width: 28px;
+        height: 28px;
+        font-size: 16px;
     }
 
     .brand-name {
-        font-size: 19px;
+        font-size: 18px;
     }
 
     .cart-icon-btn {
         order: 2;
-        width: 36px;
-        height: 36px;
+        width: 34px;
+        height: 34px;
     }
 
     .header-actions {
         order: 3;
-        gap: 4px;
+        gap: 2px;
         margin-left: auto;
     }
 
     .action-btn {
-        padding: 6px 8px;
+        padding: 5px 6px;
         gap: 4px;
-        font-size: 12px;
+        font-size: 11px;
+    }
+
+    .flag-icon {
+        width: 17px;
+        height: 12px;
+    }
+
+    .user-icon {
+        width: 17px;
+        height: 17px;
     }
 
     .search-bar {
         order: 4;
         width: 100%;
         min-width: 0;
-        padding: 3px 5px 3px 14px;
+        padding: 3px 4px 3px 12px;
     }
 
     .search-bar input {
-        font-size: 13px;
+        font-size: 12.5px;
     }
 
     .search-btn {
-        width: 30px;
-        height: 30px;
+        width: 28px;
+        height: 28px;
     }
 
+    /* Thanh điều hướng phụ: giữ cỡ chữ nhỏ vừa đủ để cả tiếng Việt & tiếng Anh xếp y hệt nhau */
     .sub-nav-container {
-        padding: 4px 3%;
+        padding: 5px 3%;
         gap: 4px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
     }
 
     .sub-nav-btn {
-        padding: 7px 9px;
+        padding: 6px 6px;
+        font-size: 10.5px;
+        gap: 3px;
+        border-width: 1.5px;
+    }
+
+    .hamburger-icon {
         font-size: 12px;
+    }
+
+    .caret {
+        font-size: 9px;
     }
 
     .main-content {
@@ -1051,22 +1078,23 @@ body {
     }
 
     .section-banner h1 {
-        font-size: 18px;
+        font-size: 17px;
     }
 
     .section-banner p {
-        font-size: 12px;
+        font-size: 11.5px;
     }
 
-    /* Hiển thị tối thiểu 3 sản phẩm theo chiều ngang trên điện thoại */
+    /* Hiển thị 3 sản phẩm theo chiều ngang trên điện thoại */
     .product-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 8px;
+        align-items: stretch;
     }
 
     .product-card {
         padding: 6px;
-        gap: 6px;
+        gap: 5px;
         border-radius: 8px;
     }
 
@@ -1076,22 +1104,30 @@ body {
     }
 
     .product-summary {
-        font-size: 11px;
+        font-size: 10.5px;
         line-height: 1.3;
+        min-height: calc(1.3em * 2);
     }
 
     .price-top-row {
-        gap: 4px;
+        gap: 3px;
     }
 
     .original-price-strike,
-    .discount-percent-badge,
-    .savings-text {
-        font-size: 10px;
+    .discount-percent-badge {
+        font-size: 9px;
     }
 
     .final-price-text {
-        font-size: 12px;
+        font-size: 11.5px;
+    }
+
+    .savings-text {
+        font-size: 8.5px;
+        line-height: 1.25;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     .card-options-drawer {
@@ -1124,7 +1160,7 @@ body {
     .card-add-btn,
     .card-buy-now-btn {
         padding: 5px 4px;
-        font-size: 10px;
+        font-size: 9.5px;
         border-radius: 5px;
     }
 

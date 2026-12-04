@@ -12,6 +12,20 @@ const products = [
         finalPrice: 1875000,
         discountPercent: 25,
         sold: 1420,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng", "Đen"],
+                optionsEn: ["White", "Black"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["100ft", "200ft"],
+                optionsEn: ["100ft", "200ft"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Govee",
             "Chiều dài & số đèn": "200ft · 120 mắt đèn LED RGBIC",
@@ -42,6 +56,20 @@ const products = [
         finalPrice: 240000,
         discountPercent: 25,
         sold: 1420,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng", "Đen", "Xanh ngọc"],
+                optionsEn: ["White", "Black", "Teal"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["S", "M", "L", "XL"],
+                optionsEn: ["S", "M", "L", "XL"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo",
             "Chất liệu": "Cotton co giãn 4 chiều thoáng mát",
@@ -72,6 +100,20 @@ const products = [
         finalPrice: 420000,
         discountPercent: 0,
         sold: 890,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Xanh rêu", "Xám khói"],
+                optionsEn: ["Moss Green", "Smoke Gray"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["S", "M", "L", "XL"],
+                optionsEn: ["S", "M", "L", "XL"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo",
             "Chất liệu": "Vải gió nhẹ trượt nước nhẹ",
@@ -102,6 +144,20 @@ const products = [
         finalPrice: 590000,
         discountPercent: 25,
         sold: 2150,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng", "Đen", "Kem"],
+                optionsEn: ["White", "Black", "Cream"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["36", "37", "38", "39", "40", "41", "42", "43"],
+                optionsEn: ["36", "37", "38", "39", "40", "41", "42", "43"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Footwear",
             "Đế giày": "Đế đàn hồi chống trơn trượt",
@@ -132,6 +188,20 @@ const products = [
         finalPrice: 285000,
         discountPercent: 25,
         sold: 1840,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trong suốt", "Xanh nhạt"],
+                optionsEn: ["Clear", "Light Teal"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["30ml", "50ml"],
+                optionsEn: ["30ml", "50ml"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Care",
             "Dung tích": "50ml",
@@ -162,6 +232,20 @@ const products = [
         finalPrice: 195000,
         discountPercent: 19,
         sold: 1260,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Rang mộc", "Rang muối nhẹ"],
+                optionsEn: ["Natural Roast", "Light Salted"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["250g", "500g"],
+                optionsEn: ["250g", "500g"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Foods",
             "Khối lượng tịnh": "500g",
@@ -192,6 +276,20 @@ const products = [
         finalPrice: 170000,
         discountPercent: 0,
         sold: 650,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng sữa", "Xanh bạc hà"],
+                optionsEn: ["Milky White", "Mint"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["100ml", "150ml"],
+                optionsEn: ["100ml", "150ml"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Care",
             "Dung tích": "150ml",
@@ -222,6 +320,20 @@ const products = [
         finalPrice: 310000,
         discountPercent: 23,
         sold: 760,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Bạc sáng", "Ánh vàng"],
+                optionsEn: ["Bright Silver", "Gold Tone"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["42cm", "45cm"],
+                optionsEn: ["42cm", "45cm"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Jewelry",
             "Chất liệu": "Bạc sáng bóng chống xỉn nhẹ",
@@ -252,6 +364,20 @@ const products = [
         finalPrice: 220000,
         discountPercent: 20,
         sold: 1120,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Kem", "Đen", "Nâu"],
+                optionsEn: ["Cream", "Black", "Brown"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["Tiêu chuẩn", "Lớn"],
+                optionsEn: ["Standard", "Large"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Accessories",
             "Chất liệu": "Vải canvas dày dặn bền bỉ",
@@ -282,6 +408,20 @@ const products = [
         finalPrice: 890000,
         discountPercent: 29,
         sold: 1630,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng", "Đen"],
+                optionsEn: ["White", "Black"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["3.5L", "5L"],
+                optionsEn: ["3.5L", "5L"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Home",
             "Dung tích": "3.5L",
@@ -312,6 +452,20 @@ const products = [
         finalPrice: 210000,
         discountPercent: 19,
         sold: 540,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Đa sắc", "Gỗ tự nhiên"],
+                optionsEn: ["Multicolor", "Natural Wood"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["36 khối", "60 khối"],
+                optionsEn: ["36 Blocks", "60 Blocks"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Kids",
             "Chất liệu": "Gỗ tự nhiên sơn an toàn cho bé",
@@ -342,6 +496,20 @@ const products = [
         finalPrice: 460000,
         discountPercent: 29,
         sold: 2410,
+        variants: [
+            {
+                labelVi: "Màu sắc",
+                labelEn: "Color",
+                optionsVi: ["Trắng", "Đen"],
+                optionsEn: ["White", "Black"]
+            },
+            {
+                labelVi: "Kích cỡ",
+                labelEn: "Size",
+                optionsVi: ["Tiêu chuẩn", "Kèm ốp"],
+                optionsEn: ["Standard", "With Case"]
+            }
+        ],
         specs: {
             "Thương hiệu": "Yayo Tech",
             "Kết nối": "Bluetooth không dây ổn định",
@@ -385,12 +553,13 @@ const uiText = {
         closeLabel: "Đóng",
         cancelSelectTitle: "Hủy chọn",
         qtyLabel: "Số lượng:",
+        variantPrefix: "Phân loại:",
         addToCart: "Thêm vào giỏ",
         confirmAdd: "Xác nhận thêm",
         addedText: "✓ Đã thêm",
         buyNow: "Mua ngay",
         detailTitle: "Chi tiết sản phẩm",
-        detailDesc: "Xem thông tin sản phẩm, chọn số lượng hoặc đặt mua nhanh trên Yayo.",
+        detailDesc: "Xem thông tin sản phẩm, chọn phân loại, số lượng hoặc đặt mua nhanh trên Yayo.",
         backToList: "← Quay lại danh sách mua tiếp",
         ratingPrefix: "Đánh giá:",
         reviewsSuffix: "lượt đánh giá",
@@ -462,12 +631,13 @@ const uiText = {
         closeLabel: "Close",
         cancelSelectTitle: "Cancel selection",
         qtyLabel: "Quantity:",
+        variantPrefix: "Options:",
         addToCart: "Add to cart",
         confirmAdd: "Confirm add",
         addedText: "✓ Added",
         buyNow: "Buy now",
         detailTitle: "Product Details",
-        detailDesc: "View product details, choose quantity, or place a quick order on Yayo.",
+        detailDesc: "View product details, choose options, quantity, or place a quick order on Yayo.",
         backToList: "← Back to list to keep shopping",
         ratingPrefix: "Rating:",
         reviewsSuffix: "reviews",
@@ -1211,6 +1381,7 @@ let cartCount = 0;
 let cartItems = [];
 let lastCartFeedback = null;
 const cardQtyMap = {};
+const cardVariantIdxMap = {};
 
 let currentViewState = {
     view: "deals",
@@ -1273,6 +1444,73 @@ function getProductSpecs(product) {
 
 function getProductFullDesc(product) {
     return currentLang === "en" && product.fullDescEn ? product.fullDescEn : product.fullDesc;
+}
+
+function getProductVariants(product) {
+    return Array.isArray(product.variants) ? product.variants : [];
+}
+
+function getSelectedVariantIndices(product) {
+    const variants = getProductVariants(product);
+    if (!Array.isArray(cardVariantIdxMap[product.id]) || cardVariantIdxMap[product.id].length !== variants.length) {
+        cardVariantIdxMap[product.id] = variants.map(() => 0);
+    }
+    return cardVariantIdxMap[product.id];
+}
+
+function getVariantOptionList(variantGroup, lang = currentLang) {
+    return lang === "en" && Array.isArray(variantGroup.optionsEn)
+        ? variantGroup.optionsEn
+        : variantGroup.optionsVi;
+}
+
+function getVariantLabel(variantGroup, lang = currentLang) {
+    return lang === "en" && variantGroup.labelEn
+        ? variantGroup.labelEn
+        : variantGroup.labelVi;
+}
+
+function formatVariantSummary(product, variantIndices, lang = currentLang) {
+    const variants = getProductVariants(product);
+    if (!variants.length) return "";
+    return variants
+        .map((group, gIdx) => {
+            const label = getVariantLabel(group, lang);
+            const opts = getVariantOptionList(group, lang);
+            const safeIdx = Math.min(Math.max(0, Number(variantIndices?.[gIdx]) || 0), opts.length - 1);
+            return `${label}: ${opts[safeIdx]}`;
+        })
+        .join(" · ");
+}
+
+function renderVariantGroupsHtml(product, variantIndices, scopePrefix, compact = false) {
+    const variants = getProductVariants(product);
+    if (!variants.length) return "";
+
+    return variants
+        .map((group, gIdx) => {
+            const label = getVariantLabel(group);
+            const opts = getVariantOptionList(group);
+            const activeIdx = Math.min(Math.max(0, Number(variantIndices?.[gIdx]) || 0), opts.length - 1);
+
+            const pillsHtml = opts
+                .map((optText, oIdx) => {
+                    const activeClass = oIdx === activeIdx ? "active" : "";
+                    return `<button type="button" class="variant-rect-btn ${activeClass}" data-variant-scope="${scopePrefix}" data-variant-pid="${product.id}" data-variant-group="${gIdx}" data-variant-opt="${oIdx}">${optText}</button>`;
+                })
+                .join("");
+
+            return `
+                <div class="variant-group-block ${compact ? "compact" : ""}">
+                    <div class="variant-group-header">
+                        <span class="variant-group-label">${label}:</span>
+                        <span class="variant-selected-val" data-variant-display="${scopePrefix}-${product.id}-${gIdx}">${opts[activeIdx]}</span>
+                    </div>
+                    <div class="variant-rect-list">${pillsHtml}</div>
+                </div>
+            `;
+        })
+        .join("");
 }
 
 function formatVND(amount) {
@@ -1410,8 +1648,12 @@ function triggerCartIconFeedback(feedbackObj = null) {
 
 function renderCardOptionsDrawer(product) {
     const qtyVal = getCardQty(product.id);
+    const selectedIndices = getSelectedVariantIndices(product);
+    const variantsHtml = renderVariantGroupsHtml(product, selectedIndices, "card", true);
+
     return `
         <div class="card-options-drawer" data-options-drawer="${product.id}">
+            ${variantsHtml}
             <div class="card-option-row">
                 <span>${t("qtyLabel")}</span>
                 <div class="card-qty-stepper">
@@ -1424,11 +1666,17 @@ function renderCardOptionsDrawer(product) {
     `;
 }
 
-function addProductToCart(product, qty, orderMode = "add") {
+function addProductToCart(product, qty, orderMode = "add", variantIndices = null) {
     const safeQty = Math.max(1, Number(qty) || 1);
     const modeKey = orderMode === "buy-now" ? "buy-now" : "add";
+    const resolvedIndices = Array.isArray(variantIndices)
+        ? [...variantIndices]
+        : [...getSelectedVariantIndices(product)];
+    const variantKey = resolvedIndices.join("-");
 
-    const existing = cartItems.find((item) => item.id === product.id && item.orderMode === modeKey);
+    const existing = cartItems.find(
+        (item) => item.id === product.id && item.orderMode === modeKey && (item.variantKey || "") === variantKey
+    );
     if (existing) {
         existing.qty += safeQty;
     } else {
@@ -1437,7 +1685,9 @@ function addProductToCart(product, qty, orderMode = "add") {
             image: product.image,
             price: product.finalPrice,
             qty: safeQty,
-            orderMode: modeKey
+            orderMode: modeKey,
+            variantIndices: resolvedIndices,
+            variantKey
         });
     }
 
@@ -1463,7 +1713,8 @@ function placeOrderFromCart(addressInputValue) {
 
     const itemsSnapshot = cartItems.map((item) => ({
         productId: item.id,
-        qty: item.qty
+        qty: item.qty,
+        variantIndices: item.variantIndices ? [...item.variantIndices] : []
     }));
     const totalAmount = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
 
@@ -1523,12 +1774,17 @@ function renderCartView() {
     const itemsHtml = cartItems.map((item, idx) => {
         const product = products.find((p) => p.id === item.id);
         const itemName = product ? getProductName(product) : "";
+        const variantSummary = product ? formatVariantSummary(product, item.variantIndices) : "";
         const statusLabel = item.orderMode === "buy-now" ? t("statusBuyNow") : t("statusAdd");
         const extraNote = item.orderMode === "buy-now" ? t("noteBuyNow") : t("noteAdd");
 
         const thumbHtml = item.image
             ? `<img src="${item.image}" alt="${itemName}">`
             : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:11px;color:#005f6b;text-align:center;padding:4px;">${t("cartNoImage")}</div>`;
+
+        const variantLineHtml = variantSummary
+            ? `<div style="font-size:12.5px;font-weight:600;color:#111827;margin-bottom:4px;">${t("variantPrefix")} ${variantSummary}</div>`
+            : "";
 
         const lineTotal = item.price * item.qty;
 
@@ -1538,6 +1794,7 @@ function renderCartView() {
                 <div>
                     <span class="cart-status-badge">${statusLabel}</span>
                     <div class="cart-item-clickable" data-open-product-id="${item.id}" title="${t("viewProductTitle")}" style="font-weight:700;color:#0f3d3e;margin-bottom:4px;">${itemName}</div>
+                    ${variantLineHtml}
                     <div style="font-size:13px;color:#355f63;">${t("unitPricePrefix")} ${formatVND(item.price)}</div>
                     <div class="cart-qty-control">
                         <span style="font-size:12px;color:#355f63;">${t("qtyLabel")}</span>
@@ -1653,6 +1910,35 @@ function returnToPreviousList() {
     }
 }
 
+function bindVariantButtons(containerEl, scopePrefix) {
+    containerEl.querySelectorAll(`[data-variant-scope="${scopePrefix}"]`).forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const pid = Number(btn.dataset.variantPid);
+            const gIdx = Number(btn.dataset.variantGroup);
+            const oIdx = Number(btn.dataset.variantOpt);
+            const product = products.find((item) => item.id === pid);
+            if (!product) return;
+
+            const indices = getSelectedVariantIndices(product);
+            indices[gIdx] = oIdx;
+
+            containerEl
+                .querySelectorAll(`[data-variant-scope="${scopePrefix}"][data-variant-pid="${pid}"][data-variant-group="${gIdx}"]`)
+                .forEach((pill) => {
+                    pill.classList.toggle("active", Number(pill.dataset.variantOpt) === oIdx);
+                });
+
+            const displayEl = containerEl.querySelector(`[data-variant-display="${scopePrefix}-${pid}-${gIdx}"]`);
+            const group = getProductVariants(product)[gIdx];
+            if (displayEl && group) {
+                const opts = getVariantOptionList(group);
+                displayEl.textContent = opts[oIdx] || "";
+            }
+        });
+    });
+}
+
 function renderProductCards(list) {
     if (!list.length) {
         dynamicView.innerHTML = `<p>${t("noProducts")}</p>`;
@@ -1703,6 +1989,8 @@ function renderProductCards(list) {
     }).join("");
 
     dynamicView.innerHTML = `<div class="product-grid">${cardsHtml}</div>`;
+
+    bindVariantButtons(dynamicView, "card");
 
     const resetCardSelection = (id) => {
         const drawer = dynamicView.querySelector(`[data-options-drawer="${id}"]`);
@@ -1763,7 +2051,7 @@ function renderProductCards(list) {
                 return;
             }
 
-            addProductToCart(selected, getCardQty(id), "add");
+            addProductToCart(selected, getCardQty(id), "add", getSelectedVariantIndices(selected));
             resetCardSelection(id);
             flashAddedButton(btn, t("addToCart"));
         });
@@ -1808,6 +2096,8 @@ function showProductDetail(product) {
     const reviewCountValue = product.reviewCount ?? 150;
     const soldClass = product.sold > 800 ? "detail-sold-bold" : "detail-sold-normal";
     const hasDiscount = product.finalPrice < product.originalPrice;
+    const selectedIndices = getSelectedVariantIndices(product);
+    const detailVariantsHtml = renderVariantGroupsHtml(product, selectedIndices, "detail", false);
 
     const detailImgHtml = product.image
         ? `<img src="${product.image}" alt="${pName}">`
@@ -1839,6 +2129,7 @@ function showProductDetail(product) {
                         <span class="detail-final-price">${formatVND(product.finalPrice)}</span>
                         ${hasDiscount ? `<span class="detail-original-strike">${formatVND(product.originalPrice)}</span>` : ""}
                     </div>
+                    ${detailVariantsHtml ? `<div class="detail-variants-section">${detailVariantsHtml}</div>` : ""}
                     <div class="detail-qty-row">
                         <span>${t("qtyLabel")}</span>
                         <div class="qty-stepper">
@@ -1860,6 +2151,8 @@ function showProductDetail(product) {
             </div>
         </section>
     `;
+
+    bindVariantButtons(dynamicView, "detail");
 
     document.getElementById("back-to-list-btn")?.addEventListener("click", () => {
         returnToPreviousList();
@@ -1884,12 +2177,12 @@ function showProductDetail(product) {
 
     const detailAddBtn = document.getElementById("detail-add-cart-btn");
     detailAddBtn?.addEventListener("click", () => {
-        addProductToCart(product, getQty(), "add");
+        addProductToCart(product, getQty(), "add", getSelectedVariantIndices(product));
         flashAddedButton(detailAddBtn, t("detailAddCart"));
     });
 
     document.getElementById("detail-buy-now-btn")?.addEventListener("click", () => {
-        addProductToCart(product, getQty(), "buy-now");
+        addProductToCart(product, getQty(), "buy-now", getSelectedVariantIndices(product));
         renderCartView();
     });
 
@@ -1981,7 +2274,8 @@ function showOrdersView(noticeCode = "") {
             .map((entry) => {
                 const prod = products.find((p) => p.id === entry.productId);
                 const pName = prod ? getProductName(prod) : "";
-                return `${pName} x${entry.qty}`;
+                const vText = prod ? formatVariantSummary(prod, entry.variantIndices) : "";
+                return vText ? `${pName} (${vText}) x${entry.qty}` : `${pName} x${entry.qty}`;
             })
             .join(", ");
 
